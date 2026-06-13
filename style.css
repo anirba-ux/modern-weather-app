@@ -10,7 +10,7 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    overflow:hidden;
+    overflow-x:hidden;
     position:relative;
     background-size:400% 400%;
     
@@ -65,7 +65,7 @@ body{
 /* Glassmorphism Card */
 .container{
     width:420px;
-    padding:30px;
+    padding:22px 25px;
 
     border-radius:30px;
 
@@ -150,14 +150,14 @@ body{
 }
 
 .weather-icon{
-    width:150px;
-    height:150px;
+    width:110px;
+    height:110px;
 
     object-fit:contain;
 
     display:block;
 
-    margin:20px auto;
+    margin:15px auto;
 }
 
 .temp{
@@ -176,18 +176,18 @@ body{
 
 /* Details */
 .details{
-    margin-top:30px;
+    margin-top:20px;
 
     display:grid;
     grid-template-columns:repeat(3,1fr);
 
-    gap:15px;
+    gap:12px;
 }
 
 .card{
     background:rgba(255,255,255,.1);
 
-    padding:15px;
+    padding:12px;
 
     border-radius:20px;
 
@@ -231,13 +231,27 @@ body.dark .theme-toggle{
 
     .container{
         width:95%;
+        padding:18px;
+        max-height:90vh;
+        overflow-y:auto;
+    }
+
+    .weather-icon{
+        width:90px;
+        height:90px;
+    }
+
+    .temp{
+        font-size:42px;
     }
 
     .details{
         grid-template-columns:1fr;
+        gap:10px;
+        margin-top:15px;
     }
 
-    .temp{
-        font-size:50px;
+    .card{
+        padding:10px;
     }
 }
