@@ -342,10 +342,12 @@ body.dark .container{
         font-size:42px;
     }
 
-    .weather-icon{
-        width:90px;
-        height:90px;
+    .weather-icon img,
+    .weather-icon svg{
+        width:60px;
+        height:60px;
     }
+}
 
     .details{
         grid-template-columns:1fr;
