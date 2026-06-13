@@ -1,130 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Weather App</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Weather App</title>
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css"/>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
 </head>
+
 <body>
 
-     <div class="bg-image"></div>
-    
+<div class="bg-image"></div>
 
-    <div class="container">
+<div class="container">
 
-        <!-- Top Bar -->
-        <div class="top-bar">
-
-            <h2>🌤 Weather</h2>
-
-            <button class="theme-toggle">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-
+    <!-- TOP -->
+    <div class="top-bar">
+        <div class="weather-icon">
+            <img src="./cloudy.png" alt="">
+            <h2> Weather</h2>
         </div>
 
-        <!-- Search -->
-        <div class="search-box">
+        <button class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
 
-            <input
-                type="text"
-                class="search-input"
-                placeholder="Search city..."
-            >
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input class="search-input" type="text" placeholder="Search city...">
+        <button class="search-btn">
+            <i class="fa fa-search"></i>
+        </button>
+    </div>
 
-            <button class="search-btn">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </button>
+    <!-- LOADING -->
+    <div class="loading">Loading...</div>
 
-        </div>
+    <!-- ERROR -->
+    <div class="error">City not found!</div>
 
-        <!-- Loading -->
-        <div class="loading">
-            Loading...
-        </div>
+    <!-- WEATHER BOX -->
+    <div class="weather-box">
 
-        <!-- Error -->
-        <div class="error">
-            City not found!
-        </div>
+        <img class="weather-icon" src=""/>
 
-        <!-- Weather -->
-        <div class="weather-box">
+        <h1 class="temp"></h1>
+        <h2 class="city"></h2>
 
-            <img
-                src=""
-                alt="Weather Icon"
-                class="weather-icon"
-            >
+        <button class="forecast-btn">
+            📅 Forecast
+        </button>
 
-            <h1 class="temp"></h1>
+        <p class="description"></p>
 
-            <h2 class="city"></h2>
-
-            <p class="description"></p>
-
-            <div class="details">
-
-                <!-- Humidity -->
-                <div class="card">
-
-                    <i class="fa-solid fa-droplet"></i>
-
-                    <div>
-
-                        <p>Humidity</p>
-
-                        <span class="humidity"></span>
-
-                    </div>
-
-                </div>
-
-                <!-- Wind -->
-                <div class="card">
-
-                    <i class="fa-solid fa-wind"></i>
-
-                    <div>
-
-                        <p>Wind</p>
-
-                        <span class="wind"></span>
-
-                    </div>
-
-                </div>
-
-                <!-- Visibility -->
-                <div class="card">
-
-                    <i class="fa-solid fa-eye"></i>
-
-                    <div>
-
-                        <p>Visibility</p>
-
-                        <span class="visibility"></span>
-
-                    </div>
-
-                </div>
-
+        <div class="details">
+            <div class="card">
+                <i class="fa fa-water"></i>
+                <span class="humidity"></span>
             </div>
 
+            <div class="card">
+                <i class="fa fa-wind"></i>
+                <span class="wind"></span>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-eye"></i>
+                <span class="visibility"></span>
+            </div>
         </div>
 
     </div>
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+    <!-- FORECAST SCREEN -->
+    <div class="forecast-box">
 
+        <button class="back-btn">⬅ Back</button>
+
+        <h3>Hourly Forecast</h3>
+        <div class="hourly-container"></div>
+
+        <h3>5 Day Forecast</h3>
+        <div class="forecast-container"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
