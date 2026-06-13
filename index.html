@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Weather App</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <div class="bg-image"></div>
+    
+
+    <div class="container">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+
+            <h2>🌤 Weather</h2>
+
+            <button class="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                class="search-input"
+                placeholder="Search city..."
+            >
+
+            <button class="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+        <div class="loading">
+            Loading...
+        </div>
+
+        <!-- Error -->
+        <div class="error">
+            City not found!
+        </div>
+
+        <!-- Weather -->
+        <div class="weather-box">
+
+            <img
+                src=""
+                alt="Weather Icon"
+                class="weather-icon"
+            >
+
+            <h1 class="temp"></h1>
+
+            <h2 class="city"></h2>
+
+            <p class="description"></p>
+
+            <div class="details">
+
+                <!-- Humidity -->
+                <div class="card">
+
+                    <i class="fa-solid fa-droplet"></i>
+
+                    <div>
+
+                        <p>Humidity</p>
+
+                        <span class="humidity"></span>
+
+                    </div>
+
+                </div>
+
+                <!-- Wind -->
+                <div class="card">
+
+                    <i class="fa-solid fa-wind"></i>
+
+                    <div>
+
+                        <p>Wind</p>
+
+                        <span class="wind"></span>
+
+                    </div>
+
+                </div>
+
+                <!-- Visibility -->
+                <div class="card">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    <div>
+
+                        <p>Visibility</p>
+
+                        <span class="visibility"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
