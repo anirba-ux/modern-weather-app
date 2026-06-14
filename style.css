@@ -211,25 +211,6 @@ body{
     margin-top:10px;
 }
 
-/* .back-btn{
-    padding:8px 12px;
-    border:none;
-    border-radius:20px;
-    cursor:pointer;
-    margin-left:5px;
-    background:#e87d0b;
-    color:white;
-
-    margin-bottom:10px;
-    transition:0.3s;
-
-    text-align: center;
-    padding-left: -16px;
-}
-
-.back-btn:hover{
-    background:#dc2626;
-} */
 
 .back-btn{
     display: flex;
