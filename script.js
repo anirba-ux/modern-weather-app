@@ -282,3 +282,39 @@ backBtn.onclick = () => {
 // ================= DEFAULT =================
 
 getWeather("Kolkata");
+
+// ================= DRAG SCROLL (DESKTOP) =================
+
+let isDragging = false;
+let startX;
+let scrollLeft;
+
+hourlyContainer.addEventListener("mousedown", (e) => {
+    isDragging = true;
+
+    hourlyContainer.classList.add("dragging");
+
+    startX = e.pageX - hourlyContainer.offsetLeft;
+    scrollLeft = hourlyContainer.scrollLeft;
+});
+
+hourlyContainer.addEventListener("mouseleave", () => {
+    isDragging = false;
+    hourlyContainer.classList.remove("dragging");
+});
+
+hourlyContainer.addEventListener("mouseup", () => {
+    isDragging = false;
+    hourlyContainer.classList.remove("dragging");
+});
+
+hourlyContainer.addEventListener("mousemove", (e) => {
+    if (!isDragging) return;
+
+    e.preventDefault();
+
+    const x = e.pageX - hourlyContainer.offsetLeft;
+    const walk = (x - startX) * 0.8; // Drag speed
+
+    hourlyContainer.scrollLeft = scrollLeft - walk;
+});

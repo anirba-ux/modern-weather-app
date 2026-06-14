@@ -211,21 +211,53 @@ body{
     margin-top:10px;
 }
 
-.back-btn{
+/* .back-btn{
     padding:8px 12px;
     border:none;
     border-radius:20px;
     cursor:pointer;
-
-    background:#ef4444;
+    margin-left:5px;
+    background:#e87d0b;
     color:white;
 
     margin-bottom:10px;
     transition:0.3s;
+
+    text-align: center;
+    padding-left: -16px;
 }
 
 .back-btn:hover{
     background:#dc2626;
+} */
+
+.back-btn{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+
+    padding: 10px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+    margin-left: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 600;
+
+    padding-left: 10px;
+    padding-right: 18px;
+
+    background: #e87d0b;
+    color: white;
+
+    transition: 0.3s;
+}
+
+.back-btn:hover{
+    background: #d9730a;
 }
 
 /* ================= HEADINGS ================= */
@@ -258,20 +290,17 @@ h3{
 }
 
 .hourly-card{
-    min-width:100px;
-    flex-shrink:0;
+    flex: 0 0 120px;
+    scroll-snap-align: start;
 
-    scroll-snap-align:start;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(14px);
 
-    background:rgba(255,255,255,0.12);
-    backdrop-filter:blur(14px);
+    border-radius: 16px;
+    padding: 12px;
 
-    border-radius:16px;
-    padding:12px;
-
-    text-align:center;
-
-    transition:0.3s;
+    text-align: center;
+    transition: 0.3s;
 }
 
 .hourly-card img{
